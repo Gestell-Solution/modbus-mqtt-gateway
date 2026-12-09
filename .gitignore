@@ -1,0 +1,43 @@
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Secrets and local configuration (never commit)
+secrets.h
+config.h
+*.local.h
+.env
+*.pem
+*.key
+*.crt
+
+# Unit test build output
+firmware/Test/unit/build/
+firmware/Test/unit/out/
+
+# Node-RED runtime data and credentials
+dashboard/**/node_modules/
+dashboard/**/*_cred.json
+dashboard/**/.config.*.json
+
+# Mosquitto local data
+dashboard/**/data/
+dashboard/**/passwd
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+__pycache__/

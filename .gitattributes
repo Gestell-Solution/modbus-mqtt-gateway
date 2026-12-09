@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+*.c text
+*.h text
+*.cmake text
+*.txt text
+*.md text
+*.json text
+*.yml text
+*.yaml text
+
+*.bin binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
