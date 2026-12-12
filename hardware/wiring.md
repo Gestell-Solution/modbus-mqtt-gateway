@@ -8,10 +8,12 @@ Connection tables and bus guidance for the prototype.
 
 ## 📑 Table of Contents
 
-- [ESP32 to RS485 Transceiver](#-esp32-to-rs485-transceiver)
-- [RS485 Bus](#-rs485-bus)
-- [Power](#-power)
-- [Checks Before Power-On](#-checks-before-power-on)
+- [🔌 Wiring](#-wiring)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [🔗 ESP32 to RS485 Transceiver](#-esp32-to-rs485-transceiver)
+  - [🚌 RS485 Bus](#-rs485-bus)
+  - [🔋 Power](#-power)
+  - [✅ Checks Before Power-On](#-checks-before-power-on)
 
 ---
 
@@ -25,7 +27,7 @@ Connection tables and bus guidance for the prototype.
 | VCC | 3.3 V | |
 | GND | GND | |
 
-> 💡 The actual GPIO numbers are defined only in the firmware `config` component. See [../firmware/Src/config/README.md](../firmware/Src/config/README.md).
+> 💡 The actual GPIO numbers are defined only in the firmware `config` component. See [config component](../firmware/Src/modbus-mqtt-gateway/components/config/README.md).
 
 ---
 

@@ -8,13 +8,15 @@ ESP-IDF firmware for the Modbus-to-MQTT gateway.
 
 ## 📑 Table of Contents
 
-- [Overview](#-overview)
-- [Layered Architecture](#-layered-architecture)
-- [Folder Structure](#-folder-structure)
-- [Dependency Rules](#-dependency-rules)
-- [Build and Flash](#-build-and-flash)
-- [Local Configuration](#-local-configuration)
-- [Testing](#-testing)
+- [💾 Firmware](#-firmware)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [📌 Overview](#-overview)
+  - [🧱 Layered Architecture](#-layered-architecture)
+  - [📂 Folder Structure](#-folder-structure)
+  - [📏 Dependency Rules](#-dependency-rules)
+  - [🔨 Build and Flash](#-build-and-flash)
+  - [🔑 Local Configuration](#-local-configuration)
+  - [🧪 Testing](#-testing)
 
 ---
 
@@ -45,11 +47,15 @@ main → APP → HAL → MCAL → ESP-IDF
 ```
 firmware/
 ├── Src/
-│   ├── main/
-│   ├── config/
-│   ├── app/
-│   ├── hal/
-│   └── mcal/
+│   └── modbus-mqtt-gateway/      ESP-IDF project
+│       ├── CMakeLists.txt
+│       ├── main/
+│       ├── components/
+│       │   ├── config/
+│       │   ├── mcal/
+│       │   ├── hal/
+│       │   └── app/
+│       └── .devcontainer/
 └── Test/
     ├── unit/
     ├── mocks/
@@ -74,11 +80,13 @@ firmware/
 
 | Item | Requirement |
 |---|---|
-| Toolchain | ESP-IDF, a version supported by the target ESP32 |
+| Toolchain | ESP-IDF in the provided dev container, version to be pinned (see note below) |
 | Target | ESP32 |
 | Steps | Set up ESP-IDF, create local configuration, build, flash, open the serial monitor |
 
-> 💡 Exact ESP-IDF version and build commands are recorded here when the first buildable project is added.
+> ⚠️ The dev container currently follows the latest ESP-IDF image. Pin a specific ESP-IDF version and record it here before the first release, so builds stay reproducible.
+
+Project entry: [Src/modbus-mqtt-gateway](Src/modbus-mqtt-gateway/README.md)
 
 ---
 

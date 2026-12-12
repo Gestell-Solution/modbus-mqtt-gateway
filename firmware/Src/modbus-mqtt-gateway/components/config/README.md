@@ -2,7 +2,7 @@
 
 Single source of truth for pins and build-time constants.
 
-[⬅ Back to main README](../../../README.md) · [Firmware](../../README.md) · [Src](../README.md)
+[⬅ Back to main README](../../../../../README.md) · [Firmware](../../../../README.md) · [Project](../../README.md)
 
 ---
 

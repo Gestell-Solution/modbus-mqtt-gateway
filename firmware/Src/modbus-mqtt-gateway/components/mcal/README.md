@@ -2,15 +2,17 @@
 
 Microcontroller Abstraction Layer: thin wrappers over ESP-IDF drivers.
 
-[⬅ Back to main README](../../../README.md) · [Firmware](../../README.md) · [Src](../README.md)
+[⬅ Back to main README](../../../../../README.md) · [Firmware](../../../../README.md) · [Project](../../README.md)
 
 ---
 
 ## 📑 Table of Contents
 
-- [Responsibility](#-responsibility)
-- [Modules](#-modules)
-- [Rules](#-rules)
+- [🔩 MCAL](#-mcal)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [🎯 Responsibility](#-responsibility)
+  - [🧩 Modules](#-modules)
+  - [📏 Rules](#-rules)
 
 ---
 

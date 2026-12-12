@@ -2,16 +2,18 @@
 
 Hardware Abstraction Layer: functional hardware services built on MCAL.
 
-[⬅ Back to main README](../../../README.md) · [Firmware](../../README.md) · [Src](../README.md)
+[⬅ Back to main README](../../../../../README.md) · [Firmware](../../../../README.md) · [Project](../../README.md)
 
 ---
 
 ## 📑 Table of Contents
 
-- [Responsibility](#-responsibility)
-- [Modules](#-modules)
-- [Rules](#-rules)
-- [Open Decision](#-open-decision)
+- [🧰 HAL](#-hal)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [🎯 Responsibility](#-responsibility)
+  - [🧩 Modules](#-modules)
+  - [📏 Rules](#-rules)
+  - [❓ Open Decision](#-open-decision)
 
 ---
 
@@ -45,4 +47,4 @@ HAL presents hardware functions in application terms: send a frame on the RS485 
 
 ## ❓ Open Decision
 
-Whether Wi-Fi, MQTT, web and storage should move into a separate **Service** layer between HAL and APP is **not decided**. See [../../../docs/roadmap.md](../../../docs/roadmap.md#-open-decisions).
+Whether Wi-Fi, MQTT, web and storage should move into a separate **Service** layer between HAL and APP is **not decided**. See [docs/roadmap.md](../../../../../docs/roadmap.md#-open-decisions).

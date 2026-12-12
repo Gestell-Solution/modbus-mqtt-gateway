@@ -1,20 +1,16 @@
 # 📁 Src
 
-Production source tree of the firmware, organized as ESP-IDF components.
+Production source tree of the firmware.
 
 [⬅ Back to main README](../../README.md) · [Firmware](../README.md)
 
 ---
 
-## 📂 Components
+## 📂 Contents
 
-| Component | Layer | Details |
-|---|---|---|
-| `main` | Entry | [main/README.md](main/README.md) |
-| `config` | Constants | [config/README.md](config/README.md) |
-| `app` | Application | [app/README.md](app/README.md) |
-| `hal` | Hardware abstraction | [hal/README.md](hal/README.md) |
-| `mcal` | Microcontroller abstraction | [mcal/README.md](mcal/README.md) |
+| Folder | Description |
+|---|---|
+| [modbus-mqtt-gateway](modbus-mqtt-gateway/README.md) | The ESP-IDF project: `main` and the layered components |
 
 ---
 
