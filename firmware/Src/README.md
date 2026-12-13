@@ -10,7 +10,7 @@ Production source tree of the firmware.
 
 | Folder | Description |
 |---|---|
-| [modbus-mqtt-gateway](modbus-mqtt-gateway/README.md) | The ESP-IDF project: `main` and the layered components |
+| [modbus-mqtt-gateway](modbus-mqtt-gateway/) | The ESP-IDF project: `main` and the layered components |
 
 ---
 

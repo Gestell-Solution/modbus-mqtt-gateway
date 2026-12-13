@@ -27,7 +27,7 @@ Connection tables and bus guidance for the prototype.
 | VCC | 3.3 V | |
 | GND | GND | |
 
-> 💡 The actual GPIO numbers are defined only in the firmware `config` component. See [config component](../firmware/Src/modbus-mqtt-gateway/components/config/README.md).
+> 💡 The actual GPIO numbers are defined only in the firmware `config` component. See [config component](../firmware/Src/modbus-mqtt-gateway/config/README.md).
 
 ---
 

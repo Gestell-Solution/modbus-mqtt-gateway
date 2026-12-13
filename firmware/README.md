@@ -34,11 +34,11 @@ main → APP → HAL → MCAL → ESP-IDF
 
 | Layer | Folder | Responsibility |
 |---|---|---|
-| main | [Src/main](Src/main/README.md) | Startup and wiring |
-| config | [Src/config](Src/config/README.md) | Pins and constants |
-| APP | [Src/app](Src/app/README.md) | Modbus master, polling, buffering, publishing |
-| HAL | [Src/hal](Src/hal/README.md) | Hardware abstraction |
-| MCAL | [Src/mcal](Src/mcal/README.md) | Wrappers over ESP-IDF drivers |
+| main | 	[main](Src/modbus-mqtt-gateway/main/README.md) | Startup and wiring |
+| config | [config](Src/modbus-mqtt-gateway/config/README.md) | Pins and constants |
+| APP | [app](Src/modbus-mqtt-gateway/app/README.md) | Modbus master, polling, buffering, publishing |
+| HAL | [hal](Src/modbus-mqtt-gateway/hal/README.md) | Hardware abstraction |
+| MCAL | [mcal](Src/modbus-mqtt-gateway/mcal/README.md) | Wrappers over ESP-IDF drivers |
 
 ---
 
@@ -50,16 +50,16 @@ firmware/
 │   └── modbus-mqtt-gateway/      ESP-IDF project
 │       ├── CMakeLists.txt
 │       ├── main/
-│       ├── components/
-│       │   ├── config/
-│       │   ├── mcal/
-│       │   ├── hal/
-│       │   └── app/
+│       ├── config/
+│       ├── mcal/
+│       ├── hal/
+│       ├── app/
 │       └── .devcontainer/
 └── Test/
     ├── unit/
     ├── mocks/
     └── on_target/
+    
 ```
 
 ---
@@ -86,7 +86,7 @@ firmware/
 
 > ⚠️ The dev container currently follows the latest ESP-IDF image. Pin a specific ESP-IDF version and record it here before the first release, so builds stay reproducible.
 
-Project entry: [Src/modbus-mqtt-gateway](Src/modbus-mqtt-gateway/README.md)
+Project entry: [Src/modbus-mqtt-gateway](Src/modbus-mqtt-gateway/)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Entry point of the firmware.
 
-[⬅ Back to main README](../../../../README.md) · [Firmware](../../../README.md) · [Project](../README.md)
+[⬅ Back to main README](../../../../README.md) · [Firmware](../../../README.md) · [Src](../../README.md)
 
 ---
 

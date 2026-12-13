@@ -2,7 +2,7 @@
 
 Application layer: gateway behavior and Modbus protocol logic.
 
-[⬅ Back to main README](../../../../../README.md) · [Firmware](../../../../README.md) · [Project](../../README.md)
+[⬅ Back to main README](../../../../README.md) · [Firmware](../../../README.md) · [Src](../../README.md)
 
 ---
 
@@ -51,4 +51,4 @@ APP decides **what** the gateway does: which registers to poll, how to validate 
 
 ## 🧪 Testability
 
-Because APP never touches ESP-IDF, every module can be built on the PC against HAL mocks. See [firmware/Test/README.md](../../../../Test/README.md).
+Because APP never touches ESP-IDF, every module can be built on the PC against HAL mocks. See [firmware/Test/README.md](../../../Test/README.md).
